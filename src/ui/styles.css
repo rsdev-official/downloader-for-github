@@ -1,0 +1,82 @@
+/* Lives in shadow roots: GitHub's rules cannot reach in, its colour tokens still do. */
+:host { all: initial; display: inline-flex; font-family: var(--fontStack-system, system-ui); }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+
+button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  height: 32px; padding: 0 12px;
+  font: 500 14px/20px var(--fontStack-system, system-ui); white-space: nowrap;
+  color: var(--button-default-fgColor-rest, #25292e);
+  background: var(--button-default-bgColor-rest, #f6f8fa);
+  border: 1px solid var(--button-default-borderColor-rest, #d1d9e0); border-radius: 6px;
+  cursor: pointer; user-select: none; -webkit-user-select: none;
+  transition: background-color 80ms;
+}
+button:hover { background: var(--button-default-bgColor-hover, #eff2f5); }
+button:active { background: var(--button-default-bgColor-active, #e6eaef); }
+button:focus-visible { outline: 2px solid var(--focus-outlineColor, #0969da); outline-offset: -2px; box-shadow: inset 0 0 0 3px var(--bgColor-default, #fff); }
+.primary {
+  color: var(--button-primary-fgColor-rest, #fff); background: var(--button-primary-bgColor-rest, #1f883d);
+  border-color: var(--button-primary-borderColor-rest, #1f232826);
+}
+.primary:hover { background: var(--button-primary-bgColor-hover, #1c8139); }
+.primary:active { background: var(--button-primary-bgColor-active, #197935); }
+
+.icon { width: 16px; height: 16px; flex: none; fill: currentColor; }
+.download > .icon, .caret > .icon { color: var(--fgColor-muted, #59636e); }
+.primary > .icon { color: inherit; }
+.spinner {
+  width: 14px; height: 14px; margin: 1px; flex: none; border-radius: 50%;
+  border: 2px solid color-mix(in srgb, currentColor 25%, transparent); border-top-color: currentColor; animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { rotate: 1turn; } }
+
+.count {
+  min-width: 20px; padding: 0 6px; border-radius: 20px; font-size: 12px; line-height: 18px; text-align: center;
+  background: var(--buttonCounter-default-bgColor-rest, #818b981f);
+}
+.primary > .count { background: var(--buttonCounter-primary-bgColor-rest, #002d1133); }
+button:disabled { cursor: default; color: var(--fgColor-disabled, #818b98); background: var(--button-default-bgColor-rest, #f6f8fa); }
+button:disabled > .icon { color: inherit; }
+
+.group { display: inline-flex; }
+.group .download { border-start-end-radius: 0; border-end-end-radius: 0; min-width: 0; font-variant-numeric: tabular-nums; }
+.group .tight { padding: 0 8px; gap: 4px; }
+.group .caret { width: 28px; padding: 0; margin-inline-start: -1px; border-start-start-radius: 0; border-end-start-radius: 0; }
+.group button:focus-visible { z-index: 1; }
+
+[popover]:focus { outline: 1px solid var(--borderColor-muted, #d1d9e0b3); }
+[popover] {
+  position: fixed; inset: auto; padding: 0; border: 0; color: var(--fgColor-default, #1f2328);
+  background: var(--overlay-bgColor, #fff); border-radius: 12px;
+  box-shadow: var(--shadow-floating-small, 0 0 0 1px #d1d9e040, 0 6px 12px -3px #25292e0a, 0 6px 18px 0 #25292e1f);
+  outline: 1px solid var(--borderColor-muted, #d1d9e0b3); outline-offset: -1px;
+}
+.menu { padding: 8px; min-width: 216px; width: max-content; }
+.menu button {
+  display: flex; width: 100%; justify-content: flex-start; padding: 0 8px; font-weight: 400;
+  color: inherit; background: none; border: 0;
+}
+.menu button:hover, .menu button:focus-visible { background: var(--control-transparent-bgColor-hover, #818b981a); }
+.menu .icon { color: var(--fgColor-muted, #59636e); }
+
+.card { width: 336px; max-width: calc(100vw - 32px); padding: 16px; font: 400 14px/20px var(--fontStack-system, system-ui); }
+.card header { display: flex; align-items: flex-start; gap: 8px; }
+.card header > .icon { margin-top: 2px; color: var(--fgColor-attention, #9a6700); }
+.card h2 { flex: 1; min-width: 0; font: 600 14px/20px var(--fontStack-system, system-ui); overflow-wrap: anywhere; }
+.card p, .card li { color: var(--fgColor-muted, #59636e); font-size: 12px; line-height: 18px; font-variant-numeric: tabular-nums; }
+.card p { margin-top: 4px; }
+.card ul { margin-top: 8px; padding: 0; list-style: none; }
+.card li { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: ui-monospace, monospace; }
+.card footer { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.card .close { width: 28px; height: 28px; margin: -4px -4px -4px 0; padding: 0; background: none; border: 0; color: var(--fgColor-muted, #59636e); flex: none; }
+.card .close:hover { background: var(--control-transparent-bgColor-hover, #818b981a); }
+.bar { height: 8px; margin-top: 12px; border-radius: 4px; overflow: hidden; background: var(--progressBar-track-bgColor, #d1d9e0); }
+.bar > div { height: 100%; width: 100%; background: var(--progressBar-bgColor-success, #1f883d); transform-origin: left; transition: scale 160ms linear; }
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner { animation-duration: 2.4s; }
+  .bar > div, button { transition: none; }
+}
+@media (forced-colors: active) { [popover] { border: 1px solid; } }

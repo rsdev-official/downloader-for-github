@@ -1,0 +1,607 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		57D4EEC32F87EC020040595E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EEC22F87EC020040595E /* Assets.xcassets */; };
+		57D4EECA2F87EC020040595E /* GHDownloader Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 57D4EEC92F87EC020040595E /* GHDownloader Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		57D4EECF2F87EC020040595E /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D4EECE2F87EC020040595E /* SafariWebExtensionHandler.swift */; };
+		57D4EEDE2F87EC020040595E /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EEDC2F87EC020040595E /* manifest.json */; };
+		57D4EEE62F87EC030040595E /* content.css in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EEE02F87EC030040595E /* content.css */; };
+		57D4EEE72F87EC030040595E /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EEE12F87EC030040595E /* content.js */; };
+		57D4EEE82F87EC030040595E /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EEE22F87EC030040595E /* popup.html */; };
+		57D4EEE92F87EC030040595E /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EEE32F87EC030040595E /* popup.js */; };
+		57D4EEEA2F87EC030040595E /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EEE42F87EC030040595E /* popup.css */; };
+		57D4EEEB2F87EC030040595E /* images in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EEE52F87EC030040595E /* images */; };
+		57D4EEF02F88A0010040595E /* GHDownloaderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D4EEEF2F88A0010040595E /* GHDownloaderApp.swift */; };
+		57D4EEF22F88A0010040595E /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D4EEF12F88A0010040595E /* OnboardingView.swift */; };
+		57D4EEF42F88A0010040595E /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D4EEF32F88A0010040595E /* PrivacyPolicyView.swift */; };
+		57D4EF002F88A0020040595E /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EEFF2F88A0020040595E /* AppIcon.icon */; };
+		57D4EF102F88A0030040595E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EF122F88A0030040595E /* PrivacyInfo.xcprivacy */; };
+		57D4EF112F88A0030040595E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EF122F88A0030040595E /* PrivacyInfo.xcprivacy */; };
+		57D4EF132F88A0030040595E /* Credits.html in Resources */ = {isa = PBXBuildFile; fileRef = 57D4EF142F88A0030040595E /* Credits.html */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		57D4EECB2F87EC020040595E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 57D4EEA62F87EC010040595E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 57D4EEC82F87EC020040595E;
+			remoteInfo = "GHDownloader Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		57D4EED62F87EC020040595E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				57D4EECA2F87EC020040595E /* GHDownloader Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		57D4EEAE2F87EC010040595E /* Downloader for GitHub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Downloader for GitHub.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		57D4EEC22F87EC020040595E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		57D4EEC42F87EC020040595E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		57D4EEC92F87EC020040595E /* GHDownloader Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "GHDownloader Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		57D4EECE2F87EC020040595E /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		57D4EED02F87EC020040595E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		57D4EEDC2F87EC020040595E /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		57D4EEE02F87EC030040595E /* content.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = content.css; sourceTree = "<group>"; };
+		57D4EEE12F87EC030040595E /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = content.js; sourceTree = "<group>"; };
+		57D4EEE22F87EC030040595E /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = popup.html; sourceTree = "<group>"; };
+		57D4EEE32F87EC030040595E /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = popup.js; sourceTree = "<group>"; };
+		57D4EEE42F87EC030040595E /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = popup.css; sourceTree = "<group>"; };
+		57D4EEE52F87EC030040595E /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; path = images; sourceTree = "<group>"; };
+		57D4EEEF2F88A0010040595E /* GHDownloaderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GHDownloaderApp.swift; sourceTree = "<group>"; };
+		57D4EEF12F88A0010040595E /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		57D4EEF32F88A0010040595E /* PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		57D4EEFF2F88A0020040595E /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		57D4EF122F88A0030040595E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		57D4EF142F88A0030040595E /* Credits.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = Credits.html; sourceTree = "<group>"; };
+		57D4EF152F88A0040040595E /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		57D4EEAB2F87EC010040595E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D4EEC62F87EC020040595E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		57D4EEA52F87EC010040595E = {
+			isa = PBXGroup;
+			children = (
+				57D4EEB02F87EC010040595E /* GHDownloader */,
+				57D4EECD2F87EC020040595E /* GHDownloader Extension */,
+				57D4EF152F88A0040040595E /* Signing.xcconfig */,
+				57D4EEAF2F87EC010040595E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		57D4EEAF2F87EC010040595E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				57D4EEAE2F87EC010040595E /* Downloader for GitHub.app */,
+				57D4EEC92F87EC020040595E /* GHDownloader Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		57D4EEB02F87EC010040595E /* GHDownloader */ = {
+			isa = PBXGroup;
+			children = (
+				57D4EEEF2F88A0010040595E /* GHDownloaderApp.swift */,
+				57D4EEF12F88A0010040595E /* OnboardingView.swift */,
+				57D4EEF32F88A0010040595E /* PrivacyPolicyView.swift */,
+				57D4EEFF2F88A0020040595E /* AppIcon.icon */,
+				57D4EEC22F87EC020040595E /* Assets.xcassets */,
+				57D4EEC42F87EC020040595E /* Info.plist */,
+				57D4EF122F88A0030040595E /* PrivacyInfo.xcprivacy */,
+				57D4EF142F88A0030040595E /* Credits.html */,
+			);
+			path = GHDownloader;
+			sourceTree = "<group>";
+		};
+		57D4EECD2F87EC020040595E /* GHDownloader Extension */ = {
+			isa = PBXGroup;
+			children = (
+				57D4EEDA2F87EC020040595E /* Resources */,
+				57D4EECE2F87EC020040595E /* SafariWebExtensionHandler.swift */,
+				57D4EED02F87EC020040595E /* Info.plist */,
+			);
+			path = "GHDownloader Extension";
+			sourceTree = "<group>";
+		};
+		57D4EEDA2F87EC020040595E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				57D4EEDC2F87EC020040595E /* manifest.json */,
+				57D4EEE02F87EC030040595E /* content.css */,
+				57D4EEE12F87EC030040595E /* content.js */,
+				57D4EEE22F87EC030040595E /* popup.html */,
+				57D4EEE32F87EC030040595E /* popup.js */,
+				57D4EEE42F87EC030040595E /* popup.css */,
+				57D4EEE52F87EC030040595E /* images */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		57D4EEAD2F87EC010040595E /* GHDownloader */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57D4EED72F87EC020040595E /* Build configuration list for PBXNativeTarget "GHDownloader" */;
+			buildPhases = (
+				57D4EEAA2F87EC010040595E /* Sources */,
+				57D4EEAB2F87EC010040595E /* Frameworks */,
+				57D4EEAC2F87EC010040595E /* Resources */,
+				57D4EED62F87EC020040595E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				57D4EECC2F87EC020040595E /* PBXTargetDependency */,
+			);
+			name = GHDownloader;
+			packageProductDependencies = (
+			);
+			productName = GHDownloader;
+			productReference = 57D4EEAE2F87EC010040595E /* Downloader for GitHub.app */;
+			productType = "com.apple.product-type.application";
+		};
+		57D4EEC82F87EC020040595E /* GHDownloader Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57D4EED32F87EC020040595E /* Build configuration list for PBXNativeTarget "GHDownloader Extension" */;
+			buildPhases = (
+				57D4EEC52F87EC020040595E /* Sources */,
+				57D4EEC62F87EC020040595E /* Frameworks */,
+				57D4EEC72F87EC020040595E /* Resources */,
+				57D4EEF02F87EC030040595E /* Name the test build */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "GHDownloader Extension";
+			packageProductDependencies = (
+			);
+			productName = "GHDownloader Extension";
+			productReference = 57D4EEC92F87EC020040595E /* GHDownloader Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		57D4EEA62F87EC010040595E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					57D4EEAD2F87EC010040595E = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					57D4EEC82F87EC020040595E = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 57D4EEA92F87EC010040595E /* Build configuration list for PBXProject "GHDownloader" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 57D4EEA52F87EC010040595E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 57D4EEAF2F87EC010040595E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				57D4EEAD2F87EC010040595E /* GHDownloader */,
+				57D4EEC82F87EC020040595E /* GHDownloader Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		57D4EEAC2F87EC010040595E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57D4EF002F88A0020040595E /* AppIcon.icon in Resources */,
+				57D4EEC32F87EC020040595E /* Assets.xcassets in Resources */,
+				57D4EF102F88A0030040595E /* PrivacyInfo.xcprivacy in Resources */,
+				57D4EF132F88A0030040595E /* Credits.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D4EEC72F87EC020040595E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57D4EEDE2F87EC020040595E /* manifest.json in Resources */,
+				57D4EEE62F87EC030040595E /* content.css in Resources */,
+				57D4EEE72F87EC030040595E /* content.js in Resources */,
+				57D4EEE82F87EC030040595E /* popup.html in Resources */,
+				57D4EEE92F87EC030040595E /* popup.js in Resources */,
+				57D4EEEA2F87EC030040595E /* popup.css in Resources */,
+				57D4EEEB2F87EC030040595E /* images in Resources */,
+				57D4EF112F88A0030040595E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		57D4EEF02F87EC030040595E /* Name the test build */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Name the test build";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Safari lists extensions by the name in the manifest.\nif [ \"$CONFIGURATION\" = Debug ]; then\n  sed -i '' 's/\"Downloader for GitHub\"/\"Downloader for GitHub Dev\"/' \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/manifest.json\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		57D4EEAA2F87EC010040595E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57D4EEF02F88A0010040595E /* GHDownloaderApp.swift in Sources */,
+				57D4EEF22F88A0010040595E /* OnboardingView.swift in Sources */,
+				57D4EEF42F88A0010040595E /* PrivacyPolicyView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D4EEC52F87EC020040595E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57D4EECF2F87EC020040595E /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		57D4EECC2F87EC020040595E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 57D4EEC82F87EC020040595E /* GHDownloader Extension */;
+			targetProxy = 57D4EECB2F87EC020040595E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		57D4EED12F87EC020040595E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 57D4EF152F88A0040040595E /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		57D4EED22F87EC020040595E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 57D4EF152F88A0040040595E /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		57D4EED42F87EC020040595E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "GHDownloader Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Downloader for GitHub Dev";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Reliable Solutions";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 2.0.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = "software.reliably.github-downloader.dev.Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		57D4EED52F87EC020040595E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "GHDownloader Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Downloader for GitHub";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Reliable Solutions";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 2.0.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "software.reliably.github-downloader.Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		57D4EED82F87EC020040595E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GHDownloader/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Downloader for GitHub Dev";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Reliable Solutions";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "software.reliably.github-downloader.dev";
+				PRODUCT_NAME = "Downloader for GitHub Dev";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		57D4EED92F87EC020040595E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GHDownloader/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Downloader for GitHub";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Reliable Solutions";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "software.reliably.github-downloader";
+				PRODUCT_NAME = "Downloader for GitHub";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		57D4EEA92F87EC010040595E /* Build configuration list for PBXProject "GHDownloader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D4EED12F87EC020040595E /* Debug */,
+				57D4EED22F87EC020040595E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57D4EED32F87EC020040595E /* Build configuration list for PBXNativeTarget "GHDownloader Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D4EED42F87EC020040595E /* Debug */,
+				57D4EED52F87EC020040595E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57D4EED72F87EC020040595E /* Build configuration list for PBXNativeTarget "GHDownloader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D4EED82F87EC020040595E /* Debug */,
+				57D4EED92F87EC020040595E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 57D4EEA62F87EC010040595E /* Project object */;
+}

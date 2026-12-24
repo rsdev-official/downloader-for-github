@@ -1,0 +1,63 @@
+.react-directory-filename-column:has(> .ghd-pick) {
+  position: relative;
+}
+.ghd-pick {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  width: 40px;
+  height: 40px;
+  translate: -20px -50%;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  cursor: pointer;
+  margin: 0;
+}
+.ghd-pick > input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  background: var(--bgColor-default, #fff);
+  border: 1px solid var(--control-borderColor-emphasis, #818b98);
+  border-radius: 3px;
+}
+.ghd-pick > input:checked {
+  background: var(--control-checked-bgColor-rest, #0969da);
+  border-color: var(--control-checked-bgColor-rest, #0969da);
+}
+.ghd-pick > input:checked::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  clip-path: polygon(9% 52%, 22% 39%, 40% 57%, 78% 18%, 91% 31%, 40% 83%);
+}
+.ghd-pick > input:focus-visible {
+  outline: 2px solid var(--focus-outlineColor, #0969da);
+  outline-offset: 2px;
+}
+tr:hover .ghd-pick,
+.ghd-pick:has(> :checked),
+.ghd-pick:focus-within {
+  opacity: 1;
+}
+tr:hover .ghd-pick ~ svg,
+.ghd-pick:has(> :checked) ~ svg,
+.ghd-pick:focus-within ~ svg {
+  visibility: hidden;
+}
+tr:has(.ghd-pick > :checked) {
+  background: var(--bgColor-accent-muted, #ddf4ff);
+}
+@media print {
+  .ghd-pick {
+    display: none;
+  }
+}

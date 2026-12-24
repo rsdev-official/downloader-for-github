@@ -1,0 +1,26 @@
+{
+  "name": "downloader-for-github",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Download a folder, or just the files you pick, from GitHub in Safari.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "dev": "node esbuild.config.mjs --watch",
+    "typecheck": "tsc",
+    "test": "node --test \"tests/unit/*.test.ts\"",
+    "test:e2e": "npm run build && node --test --test-concurrency=1 \"tests/e2e/*.test.mjs\"",
+    "check": "npm run typecheck && npm test && npm run build",
+    "app": "npm run build && xcodebuild -quiet -project GHDownloader.xcodeproj -scheme GHDownloader -configuration Debug -destination generic/platform=macOS -derivedDataPath build/xcode build && osascript -e 'if application id \"software.reliably.github-downloader.dev\" is running then tell application id \"software.reliably.github-downloader.dev\" to quit' && sleep 1 && open -g \"build/xcode/Build/Products/Debug/Downloader for GitHub Dev.app\"",
+    "test:old": "npm run build && docker run --rm -v \"$PWD/GHDownloader Extension/Resources:/ext:ro\" -v \"$PWD/tests/old-webkit/run.mjs:/src/run.mjs:ro\" mcr.microsoft.com/playwright:v1.45.3-jammy bash -c 'mkdir -p /w /out && cd /w && cp /src/run.mjs . && npm init -y >/dev/null && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i --silent playwright@1.45.3 && node --test run.mjs'"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "esbuild": "0.28.2",
+    "typescript": "7.1.2"
+  }
+}

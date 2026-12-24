@@ -1,0 +1,28 @@
+name: Bug report
+description: The button is missing, a download fails, or something looks wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. If it involves a private repository, write to support@reliably.software instead.
+  - type: input
+    id: address
+    attributes:
+      label: Address of the GitHub page
+      placeholder: https://github.com/owner/repository/tree/main/folder
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you selected, what you expected and what you got. Copy the message if there was one.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: macOS, Safari and extension versions
+      placeholder: macOS 27.2, Safari 27.2, Downloader for GitHub 2.0.0
+    validations:
+      required: true
